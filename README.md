@@ -1,6 +1,6 @@
 # Stock Risk Monitor
 
-Fetches news for your watched stocks via NewsAPI, analyzes risks using Claude, and emails you a daily digest.
+Fetches news for your watched stocks via NewsAPI and other external sources, analyzes risks using Claude, and emails you a daily digest.
 
 ---
 
@@ -18,7 +18,7 @@ Edit `config.json` to add or remove tickers:
 
 ```json
 {
-  "tickers": ["AAPL", "NVDA", "TSLA"],
+  "tickers": ["VOO", "NVDA", "TSLA"],
   ...
 }
 ```
