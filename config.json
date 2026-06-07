@@ -1,0 +1,17 @@
+{
+  "tickers": ["AAPL", "NVDA", "TSLA"],
+  "email": {
+    "recipient": "joshua.ching1623@gmail.com",
+    "send_hour_utc": 12
+  },
+  "news": {
+    "days_back": 2,
+    "max_articles_per_ticker": 10,
+    "language": "en"
+  },
+  "risk": {
+    "min_severity_to_include": "low",
+    "high_threshold_score": 7,
+    "medium_threshold_score": 4
+  }
+}
